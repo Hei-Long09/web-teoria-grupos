@@ -1,0 +1,33 @@
+/* Tamaños de lectura y controles: legibles también al proyectar. */
+.lead{font-size:1.05rem}
+.reading{font-size:1rem}
+.small-copy{font-size:.95rem}
+.chapter-link{font-size:.875rem}
+.breadcrumbs,.quiet-button,.mode-button{font-size:.875rem}
+.button,.steps-toolbar .button{font-size:.875rem}
+.button.small{font-size:.8rem}
+.control-label,select{font-size:.875rem}
+.status{font-size:.875rem}
+.concept-item h3{font-size:.875rem}
+.concept-item p{font-size:.8rem}
+.section-heading p{font-size:.875rem}
+.lab-caption{font-size:.8rem}
+.figure-caption{font-size:.8rem}
+.builder label{font-size:.875rem}
+.quiz-card .prompt,.quiz-option,.quiz-answer{font-size:1rem}
+.quiz-index button{font-size:.875rem}
+.source-link,.rule,.reading-source{font-size:.8rem}
+.symmetry-card strong{font-size:.875rem}
+.symmetry-card small{font-size:.8rem}
+.perm-card .cycle{font-size:1.1rem}
+td,th{font-size:.875rem}
+.reading table{font-size:.875rem}
+.check-list li{font-size:.95rem}
+.check-list small{font-size:.875rem}
+.glossary-item dd{font-size:.95rem}
+.footer,.footer .text-link{font-size:.75rem}
+.symmetry-card .symbol{font-size:1.7rem}
+.quiz-index{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1180px){.quiz-index{grid-template-columns:repeat(3,1fr)}.top-actions{gap:14px}.breadcrumbs,.quiet-button,.mode-button{font-size:.8rem}}
+@media(max-width:720px){.quiz-index{grid-template-columns:repeat(8,1fr)}.hero h1{font-size:3.15rem}.chapter-header h1{font-size:2.5rem}.topbar{padding-inline:14px}.mode-button{font-size:.75rem}.quiet-button{font-size:.8rem}.button,.steps-toolbar .button{font-size:.875rem}.stage-card h4{font-size:.7rem}.comparison-card .lab-caption{font-size:.75rem}.comparison-card .step-indicator{font-size:.65rem}.hero-figure{padding:18px}.mini-controls{flex-wrap:wrap}.mini-controls .button{font-size:.8rem}.symmetry-card small{font-size:.75rem}.select-chip{padding:10px 7px}.select-chip span{font-size:1.3rem}.builder{gap:9px}.builder select{padding-left:9px}}
+@media(max-width:380px){.quiz-index{grid-template-columns:repeat(6,1fr)}.control-grid{grid-template-columns:1fr}.hero h1{font-size:2.9rem}.mode-button{padding:6px}.top-actions{gap:9px}}

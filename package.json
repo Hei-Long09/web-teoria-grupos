@@ -1,0 +1,1 @@
+{"name":"simetria-grupos","version":"1.0.0","private":true,"description":"Laboratorio educativo offline de permutaciones y simetrías del cuadrado","scripts":{"start":"node server.cjs","prepare":"node prepare-content.cjs","test":"node --test test/*.test.cjs"},"devDependencies":{"linkedom":"^0.18.12"}}

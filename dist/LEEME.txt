@@ -1,0 +1,19 @@
+SIMETRÍA · ÁLGEBRA EN MOVIMIENTO
+
+1. Si recibiste el ZIP, descomprímelo completo.
+2. Abre index.html con un navegador moderno.
+3. Conserva los archivos y la carpeta lecturas junto a index.html.
+
+No necesitas internet ni instalar programas para utilizar la página.
+
+Convención: a(στ) = (aσ)τ. Primero σ y después τ.
+Vértices: 1 abajo izquierda, 2 abajo derecha, 3 arriba derecha, 4 arriba izquierda.
+
+En la barra superior encontrarás el modo exposición y el glosario.
+Al pie puedes reducir el movimiento y solicitar pantalla completa.
+En modo exposición, las flechas del teclado cambian de capítulo cuando el foco no está en un control.
+
+Fuente principal: Fraleigh, J. B. (1988), Álgebra abstracta: Primer curso.
+Las referencias, notas de convención y demostraciones están dentro de la web.
+
+Esta distribución contiene los materiales propios de la experiencia. No incluye los libros PDF.
