@@ -19,6 +19,7 @@ return out.join('\n');}
 const academic=fs.readFileSync(path.join(dir,'01_contenido_academico.md'),'utf8');
 const chapters=[...academic.matchAll(/^## M(\d{2}) · (.+)\r?\n([\s\S]*?)(?=^## M\d{2}|$(?![\s\S]))/gm)].map(m=>({id:Number(m[1]),title:m[2],html:markdown(m[3])}));
 if(chapters.length!==13)throw Error('Faltan capítulos: '+chapters.length);
+chapters.push({id:13,title:'Aplicación: transforma una imagen con permutaciones',html:markdown(fs.readFileSync(path.join(dir,'17_aplicacion_imagenes.md'),'utf8'))});
 const bank=fs.readFileSync(path.join(dir,'08_banco_de_ejercicios.md'),'utf8');
 const quizzes=[...bank.matchAll(/^### E(\d{2}) · ([^\n]+)\n([\s\S]*?)(?=^### E\d{2}|^## Reglas de corrección|$(?![\s\S]))/gm)].map(m=>{
  const block=m[3],prompt=block.match(/\*\*Enunciado:\*\*([\s\S]*?)\*\*Respuesta(?: modelo)?:\*\*/)?.[1]?.trim();
@@ -32,5 +33,5 @@ if(quizzes.length!==24)throw Error('Faltan ejercicios');
 const references=markdown(fs.readFileSync(path.join(dir,'11_referencias_bibliograficas.md'),'utf8').replace(/Archivo: \[[^\]]+\]\([^\n]+\)\.?/g,''));
 fs.writeFileSync(path.join(__dirname,'dist/content.js'),'/* Contenido derivado de la planificación académica local. */\nwindow.LearningData='+JSON.stringify({chapters,quizzes,references})+';\n');
 fs.mkdirSync(path.join(__dirname,'dist/lecturas'),{recursive:true});
-for(const name of ['01_contenido_academico.md','08_banco_de_ejercicios.md','11_referencias_bibliograficas.md','14_registro_de_notaciones.md'])fs.copyFileSync(path.join(dir,name),path.join(__dirname,'dist/lecturas',name));
+for(const name of ['01_contenido_academico.md','08_banco_de_ejercicios.md','11_referencias_bibliograficas.md','14_registro_de_notaciones.md','17_aplicacion_imagenes.md'])fs.copyFileSync(path.join(dir,name),path.join(__dirname,'dist/lecturas',name));
 console.log('Preparados: '+chapters.length+' capítulos, '+quizzes.length+' ejercicios y referencias.');
